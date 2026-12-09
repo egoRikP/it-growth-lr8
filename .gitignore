@@ -1,0 +1,8 @@
+# Local Structurizr state and temporary files
+.structurizr/
+workspace.json
+workspace.json.bak
+*.log
+.env
+.DS_Store
+Thumbs.db
